@@ -1,33 +1,15 @@
-# python / virtualenv
-venv/
-airflow_env/
-env/
 __pycache__/
 *.pyc
-
-# data / big folders
-data/
-src/data/
-
-# mac / editor / OS files
-.DS_Store
-.vscode/
-.idea/
-
-# logs
-*.log
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-dist/
-build/
 .env
 .venv
-venv/
-env/
-airflow_env/
-.ipynb_checkpoints/
-.DS_Store
-.idea/
-.vscode/
+build/
+dist/
+outputs/
+data/softgym_demo/videos/
+data/softgym_demo/predictions/
+data/softgym_demo/subtitles/
+third_party/softgym/PyFlex/bindings/build/
+third_party/softgym/Anaconda3-*.sh
+submission_bundle.zip
+RUN_SUMMARY.txt
+DEMO_NOTES.md

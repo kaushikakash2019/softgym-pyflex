@@ -1,0 +1,1 @@
+A robot manipulates a cloth; the cloth is stretched and flattened.
